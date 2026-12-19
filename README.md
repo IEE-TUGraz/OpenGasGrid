@@ -41,7 +41,7 @@ If you cloned without submodules, run `git submodule update --init --recursive`.
 
 ## Quick start
 
-To reconstruct a published version of the OpenGasGrid dataset, add the input data bundle of the corresponding [Zenodo record](https://doi.org/10.5281/zenodo.24751862) to `input/initial` and follow the steps below.
+To reconstruct a published version of the OpenGasGrid dataset, unzip the input data bundle (`OpenGasGrid_input.zip`) of the corresponding [Zenodo record](https://doi.org/10.5281/zenodo.24751862) into `input` (it contains the folder `initial`) and follow the steps below.
 
 1. Starting the application from the repository root `OpenGasGrid.py` opens the GUI window.
 
