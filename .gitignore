@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# IDE and operating-system metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+CLAUDE.md
+
+# Runtime artefacts
+*.log
+~$*
+
+# Zenodo record files (license), maintained outside the repository
+zenodo/
+
+# Input data from the Zenodo input data bundle (retain the sub-folders
+# raw_input, manual_input, topology, regions, and prepared with placeholders only)
+input/initial/**
+!input/initial/
+!input/initial/*/
+!input/initial/*/.gitkeep
+
+# Local update projects (retain directory placeholder only)
+input/update/**
+!input/update/
+!input/update/.gitkeep
+
+# Generated output projects (retain directory placeholder only)
+output/**
+!output/
+!output/.gitkeep
+
+# Generated statistics (retain directory placeholder only)
+statistics/**
+!statistics/
+!statistics/.gitkeep

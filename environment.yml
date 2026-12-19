@@ -1,0 +1,23 @@
+name: OpenGasGrid
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - geopandas>=0.14,<1.2
+  - pandas>=2.2,<3
+  - shapely>=2.0.0
+  - numpy>=1.26,<2
+  - networkx>=3.0
+  - scipy>=1.12,<1.15
+  - pyproj>=3.4.0
+  - rtree>=1.0.0
+  - tqdm>=4.64.0
+  - openpyxl>=3.1.0
+  - scikit-learn>=1.4,<1.7
+  - matplotlib>=3.8,<3.11
+  - xlsxwriter
+  - tabulate
+  - tk
+  - pip
+  - pip:
+      - geojson>=3.0.0
