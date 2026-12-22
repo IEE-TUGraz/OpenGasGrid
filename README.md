@@ -106,10 +106,9 @@ If you use OpenGasGrid, please cite the paper and the dataset version:
 @article{Klatzer2026OpenGasGrid,
   author  = {Klatzer, Thomas and Quantschnig, Marco and Werner, Yannick and Wogrin, Sonja},
   title   = {European gas infrastructure data for energy system modeling},
-  journal = {},
-  volume  = {},
-  year    = {},
-  doi     = {}
+  journal = {arXiv preprint},
+  year    = {2026},
+  doi     = {https://arxiv.org/abs/2612.32256}
 }
 ```
 ```bibtex
